@@ -35,7 +35,7 @@ DEFAULT_REPOS = {
     'goevmlab': 'holiman/goevmlab',
     'eth-das-guardian': 'probe-lab/eth-das-guardian',
     'syncoor': 'ethpandaops/syncoor',
-    'zeam': 'blockblaz/zeam',
+    'zeam': 'bobincrypto/zeam',
     'ream': 'ReamLabs/ream'
     # Add more defaults as needed
 }
